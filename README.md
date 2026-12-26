@@ -59,6 +59,7 @@ Projects currently being documented:
 
 - Fungal phylogenomics
 - Comparative genomics and pangenome analysis
+- Mobile genetic elements -Starships
 - Fungal genome assembly and annotation
 - Population genetics and SNP analysis
 
